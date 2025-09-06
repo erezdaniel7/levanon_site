@@ -1,0 +1,209 @@
+<html dir="rtl">
+
+<head>
+<meta name="GENERATOR" content="Microsoft FrontPage 5.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1255">
+<title>אתר משפחת לבנון</title>
+<base target="תוכן ">
+<style>
+<!--
+div.Section1
+	{page:Section1;}
+-->
+</style>
+</head>
+
+<body background="back.jpg" bgproperties="fixed">
+
+<!-- התחלה תאריך עברי -->
+<!-- גירסה 1.1 פועל עד חודש תשרי שנת תשס"ח -->
+<!-- http://planet.nana.co.il/he_date/ -->
+<script language="JavaScript">
+monthName="";
+hd="";
+hebDate="";
+weekday="";
+today=new Date();
+m=today.getMonth()+1;
+d=today.getDate();
+y=today.getYear();
+
+switch(today.getDay()+1)
+{
+	case 1: weekday="יום ראשון"; break;
+	case 2: weekday="יום שני"; break;
+	case 3: weekday="יום שלישי"; break;
+	case 4: weekday="יום רביעי"; break;
+	case 5: weekday="יום חמישי"; break;
+	case 6: weekday="יום שישי"; break;
+	case 7: weekday="שבת"; break;
+}
+
+
+if (y==2004)
+{
+if ((m==3 && d>=23)||(m==4 && d<=21)) {monthName="בניסן ה'תשס''ד";
+	if (m==3) {hd=d-22;}
+	else {hd=d+9;}}
+else if ((m==4 && d>=22)||(m==5 && d<=20)) {monthName="באייר ה'תשס''ד";
+	if (m==4) {hd=d-21;}
+	else {hd=d+9;}}
+else if ((m==5 && d>=21)||(m==6 && d<=19)) {monthName="בסיון ה'תשס''ד";
+	if (m==5) {hd=d-20;}
+	else {hd=d+11;}}
+else if ((m==6 && d>=20)||(m==7 && d<=18)) {monthName="בתמוז ה'תשס''ד";
+	if (m==6) {hd=d-19;}
+	else {hd=d+11;}}
+else if ((m==7 && d>=19)||(m==8 && d<=17)) {monthName="באב ה'תשס''ד";
+	if (m==7) {hd=d-18;}
+	else {hd=d+13;}}
+else if ((m==8 && d>=18)||(m==9 && d<=15)) {monthName="באלול ה'תשס''ד";
+	if (m==8) {hd=d-17;}
+	else {hd=d+14;}}
+else if ((m==9 && d>=16)||(m==10 && d<=15)) {monthName="בתשרי ה'תשס''ה";
+	if (m==9) {hd=d-15;}
+	else {hd=d+15;}}
+else if ((m==10 && d>=16)||(m==11 && d<=13)) {monthName="בחשון ה'תשס''ה";
+	if (m==10) {hd=d-15;}
+	else {hd=d+16;}}
+else if ((m==11 && d>=14)||(m==12 && d<=12)) {monthName="בכסלו ה'תשס''ה";
+	if (m==11) {hd=d-13;}
+	else {hd=d+17;}}
+else if (m==12 && d>=13) {monthName="בטבת ה'תשס''ה"; hd=d-12;}
+}
+
+
+else if (y==2005)
+{
+if (m==1 && d<=10) {monthName="בטבת ה'תשס''ה"; hd=d+19;}
+else if ((m==1 && d>=11)||(m==2 && d<=9)) {monthName="בשבט ה'תשס''ה";
+	if (m==1) {hd=d-10;}
+	else {hd=d+21;}}
+else if ((m==2 && d>=10)||(m==3 && d<=11)) {monthName="באדר א' ה'תשס''ה";
+	if (m==2) {hd=d-9;}
+	else {hd=d+19;}}
+else if ((m==3 && d>=12)||(m==4 && d<=9)) {monthName="באדר ב' ה'תשס''ה";
+	if (m==3) {hd=d-11;}
+	else {hd=d+20;}}
+else if ((m==4 && d>=10)||(m==5 && d<=9)) {monthName="בניסן ה'תשס''ה";
+	if (m==4) {hd=d-9;}
+	else {hd=d+21;}}
+else if ((m==5 && d>=10)||(m==6 && d<=7)) {monthName="באייר ה'תשס''ה";
+	if (m==5) {hd=d-9;}
+	else {hd=d+22;}}
+else if ((m==6 && d>=8)||(m==7 && d<=7)) {monthName="בסיון ה'תשס''ה";
+	if (m==6) {hd=d-7;}
+	else {hd=d+23;}}
+else if ((m==7 && d>=8)||(m==8 && d<=5)) {monthName="בתמוז ה'תשס''ה";
+	if (m==7) {hd=d-7;}
+	else {hd=d+24;}}
+else if ((m==8 && d>=6)||(m==9 && d<=4)) {monthName="באב ה'תשס''ה";
+	if (m==8) {hd=d-5;}
+	else{hd=d+26;}}
+else if ((m==9 && d>=5)||(m==10 && d<=3)) {monthName="באלול ה'תשס''ה";
+	if (m==9) {hd=d-4;}
+	else {hd=d+26;}}
+else if ((m==10 && d>=4)||(m==11 && d<=2)) {monthName="בתשרי ה'תשס''ו";
+	if (m==10) {hd=d-3;}
+	else {hd=d+28;}}
+else if ((m==11 && d>=3)||(m==12 && d<=1)) {monthName="בחשון ה'תשס''ו";
+	if (m==11) {hd=d-2;}
+	else {hd=d+28;}}
+else if (m==12 && d>=2) {monthName="בכסלו ה'תשס''ו"; hd=d-1;}
+}
+
+else if (y==2006)
+{
+if (m==1 && d>=1 && d<=29) {monthName="בטבת ה'תשס''ו"; hd=d;}
+else if ((m==1 && d>=30)||(m==2 && d<=28)) {monthName="בשבט ה'תשס''ו";
+	if (m==1) {hd=d-29;}
+	else {hd=d+2;}}
+else if (m==3 && d<=29) {monthName="באדר ה'תשס''ו"; hd=d;}
+else if ((m==3 && d>=30)||(m==4 && d<=28)) {monthName="בניסן ה'תשס''ו";
+	if (m==3) {hd=d-29;}
+	else {hd=d+2;}}
+else if ((m==4 && d>=29)||(m==5 && d<=27)) {monthName="באייר ה'תשס''ו";
+	if (m==4) {hd=d-28;}
+	else {hd=d+2;}}
+else if ((m==5 && d>=28)||(m==6 && d<=26)) {monthName="בסיון ה'תשס''ו";
+	if (m==5) {hd=d-27;}
+	else {hd=d+4;}}
+else if ((m==6 && d>=27)||(m==7 && d<=25)) {monthName="בתמוז ה'תשס''ו";
+	if (m==6) {hd=d-26;}
+	else {hd=d+4;}}
+else if ((m==7 && d>=26)||(m==8 && d<=24)) {monthName="באב ה'תשס''ו";
+	if (m==7) {hd=d-25;}
+	else {hd=d+6;}}
+else if ((m==8 && d>=25)||(m==9 && d<=22)) {monthName="באלול ה'תשס''ו";
+	if (m==8) {hd=d-24;}
+	else {hd=d+7;}}
+else if ((m==9 && d>=23)||(m==10 && d<=22)) {monthName="בתשרי ה'תשס''ז";
+	if (m==9) {hd=d-22;}
+	else {hd=d+8;}}
+else if ((m==10 && d>=23)||(m==11 && d<=21)) {monthName="בחשון ה'תשס''ז";
+	if (m==10) {hd=d-22;}
+	else {hd=d+9;}}
+else if ((m==11 && d>=22)||(m==12&& d<=21)) {monthName="בכסלו ה'תשס''ז";
+	if (m==11) {hd=d-21;}
+	else {hd=d+9;}}
+else if (m==12 && d>=22) {monthName="בטבת ה'תשס''ז"; hd=d-21;}
+}
+
+else if (y==2007)
+{
+if (m==1 && d<=19) {monthName="בטבת ה'תשס''ז"; hd=d+10;}
+else if ((m==1 && d>=20)||(m==2 && d<=18)) {monthName="בשבט ה'תשס''ז";
+	if (m==1) {hd=d-19;}
+	else {hd=d+12;}}
+else if ((m==2 && d>=19)||(m==3 && d<=19)) {monthName="באדר ה'תשס''ז";
+	if (m==2) {hd=d-18;}
+	else {hd=d+10;}}
+else if ((m==3 && d>=20)||(m==4 && d<=18)) {monthName="בניסן ה'תשס''ז";
+	if (m==3) {hd=d-19;}
+	else {hd=d+12;}}
+else if ((m==4 && d>=19)||(m==5 && d<=17)) {monthName="באייר ה'תשס''ז";
+	if (m==4) {hd=d-18;}
+	else {hd=d+12;}}
+else if ((m==5 && d>=18)||(m==6 && d<=16)) {monthName="בסיון ה'תשס''ז";
+	if (m==5) {hd=d-7;}
+	else {hd=d+14;}}
+else if ((m==6 && d>=17)||(m==7 && d<=15)) {monthName="בתמוז ה'תשס''ז";
+	if (m==6) {hd=d-6;}
+	else {hd=d+14;}}
+else if ((m==7 && d>=16)||(m==8 && d<=14)) {monthName="באב ה'תשס''ז";
+	if (m==7) {hd=d-15;}
+	else {hd=d+16;}}
+else if ((m==8 && d>=15)||(m==9 && d<=12)) {monthName="באלול ה'תשס''ז";
+	if (m==8) {hd=d-14;}
+	else {hd=d+17;}}
+else if ((m==9 && d>=13)||(m==10 && d<=12)) {monthName="בתשרי ה'תשס''ח";
+	if (m==9) {hd=d-12;}
+	else {hd=d+18;}}	
+}
+
+var day = ['','א','ב','ג','ד','ה','ו','ז','ח','ט','י','י"א','י"ב','י"ג','י"ד','ט"ו','ט"ז','י"ז','י"ח','י"ט','כ','כ"א',
+	'כ"ב','כ"ג','כ"ד','כ"ה','כ"ו','כ"ז','כ"ח','כ"ט','ל']
+hebDate=day[hd];
+if ((hd<=10) || (hd==20) || (hd==30)) {hebDate=hebDate + "'";}
+
+
+document.write ("<a title='רוצה תאריך עברי גם באתרך?' target='_blank' href='http://planet.nana.co.il/he_date' style='text-decoration: none'><font face='david (hebrew)'  size='3pt' color='black'>"+ weekday + ", " + hebDate + " " + monthName + "</a></font>");
+
+</script>
+<!--סיום תאריך עברי-->
+
+<p align="center"><font size="2">
+<marquee width="365" scrollamount="5" scrolldelay="80">זאב , פזית , דניאל , יעל , אביב</marquee></font></p>
+
+<p align="center"><img border="0" src="Animation.gif" width="364" height="310"></p>
+<p align="center"><font size="2">מספר המבקרים באתר:  <script src='http://www.skateboard.co.il/sitehelp/users/counter.asp?id=9266'></script></font></p>
+
+<p align="center" dir="rtl" style="DIRECTION: rtl; TEXT-ALIGN: center; unicode-bidi: embed">
+<span dir="ltr" style="font-size: 14pt">&nbsp;To response:
+<a href="mailto:zeevl@iec.co.il" style="color: blue; text-decoration: underline; text-underline: single">
+zeevl@iec.co.il</a> : לתגובות</span><span dir="rtl" lang="HE"></span></p>
+
+</body>
+
+</html>
